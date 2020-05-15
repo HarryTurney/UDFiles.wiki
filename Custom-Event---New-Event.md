@@ -22,7 +22,27 @@ For the images I normally host them on Github and enter the raw image URL so I c
 For an example on what is what these are the images
 ![](https://cdn.discordapp.com/attachments/262408776638791680/710880712802304060/unknown.png)
 
+In this example these are my images and so I'll put it like this
+![](https://cdn.discordapp.com/attachments/262408776638791680/710882429765681343/unknown.png)
+![](https://cdn.discordapp.com/attachments/262408776638791680/710882560544342026/unknown.png)
 
+In the "id", put the ID you make for Areas
+![](https://cdn.discordapp.com/attachments/262408776638791680/710882687942000650/unknown.png)
+
+In the Quests ID put the ID you put in Quests, for name & description put whatever you want
+![](https://cdn.discordapp.com/attachments/262408776638791680/710883024119529472/unknown.png)
+
+Now that is done, for now we will stick with the trident friend built in.
+Now go to EventInfo, either use the ones I host here (some have edited info you will need to take out) or get them yourself by downloading this and loose loading it. Run the event you want and it will be in Quests
+https://discordapp.com/channels/486759973217370112/579777403233107980/694510032728883230
+
+For me I'll copy my AGL 13 I have here.
+Copy after "Sign": to after "User" and paste it in to this json_body
+![](https://cdn.discordapp.com/attachments/262408776638791680/710884096896925776/unknown.png)
+
+Make Sure the top and bottom look like this, clear out both "friend_character": {} and "user": {}
+![](https://cdn.discordapp.com/attachments/262408776638791680/710884471301341234/unknown.png)
+![](https://cdn.discordapp.com/attachments/262408776638791680/710884334101463140/unknown.png)
 
 
 
