@@ -32,7 +32,8 @@ In the "id", put the ID you make for Areas
 In the Quests ID put the ID you put in Quests, for name & description put whatever you want
 ![](https://cdn.discordapp.com/attachments/262408776638791680/710883024119529472/unknown.png)
 
-Now that is done, for now we will stick with the trident friend built in.
+Now that is done, for now we will stick with the trident friend built in. (The trident friend will copy your orginal leader while loose loading, so if you use trident it won't copy the leader but the orginal card it went over, this will be fixed when you build the patch and give the patch a higher priority)
+
 Now go to EventInfo, either use the ones I host here (some have edited info you will need to take out) or get them yourself by downloading this and loose loading it. Run the event you want and it will be in Quests
 https://discordapp.com/channels/486759973217370112/579777403233107980/694510032728883230
 
@@ -41,8 +42,27 @@ Copy after "Sign": to after "User" and paste it in to this json_body
 ![](https://cdn.discordapp.com/attachments/262408776638791680/710884096896925776/unknown.png)
 
 Make Sure the top and bottom look like this, clear out both "friend_character": {} and "user": {}
-![](https://cdn.discordapp.com/attachments/262408776638791680/710884471301341234/unknown.png)
 ![](https://cdn.discordapp.com/attachments/262408776638791680/710884334101463140/unknown.png)
+![](https://cdn.discordapp.com/attachments/262408776638791680/710884471301341234/unknown.png)
+
+Make sure to change the numbers here to your quest ID
+![](https://cdn.discordapp.com/attachments/262408776638791680/710884798993793214/unknown.png)
+
+Now run win-debug-build.bat - this will take a while for the first time but it willbe quick after that
 
 
+After that has build Loose load the database you made & the .so you find in the Build folder
+![](https://cdn.discordapp.com/attachments/262408776638791680/710886407216037988/unknown.png)
 
+When you launch, make sure Trident or Trident Friend is on. Nothing else.
+![](https://cdn.discordapp.com/attachments/262408776638791680/710888019657490443/Screenshot_20200515-171125_UD_.png)
+![](https://cdn.discordapp.com/attachments/262408776638791680/710888018684280873/Screenshot_20200515-171157_UD_.png)
+![](https://cdn.discordapp.com/attachments/262408776638791680/710888017966923776/Screenshot_20200515-171203_UD_.png)
+![](https://cdn.discordapp.com/attachments/262408776638791680/710888016910090310/Screenshot_20200515-171210_UD_.png)
+![](https://cdn.discordapp.com/attachments/262408776638791680/710888015945531422/Screenshot_20200515-171216_UD_.png)
+![](https://cdn.discordapp.com/attachments/262408776638791680/710888015123316856/Screenshot_20200515-171234_UD_.png)
+![](https://cdn.discordapp.com/attachments/262408776638791680/710888014225604669/Screenshot_20200515-171258_UD_.png)
+
+Here is the C++ file of what I've just done, I think it would still crash but that's because I haven't removed the 
+"drop": {} from the event info
+https://cdn.discordapp.com/attachments/262408776638791680/710888303439642654/main.cpp
