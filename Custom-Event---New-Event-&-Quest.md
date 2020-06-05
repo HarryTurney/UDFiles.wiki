@@ -89,7 +89,7 @@ This is my example of an quest, I'll add in information on what you should chang
 * 0
 * 2015-10-30 00:00:00
 
-Now you need to go int o Sugoroku_Maps and add a new line
+Now you need to go into Sugoroku_Maps and add a new line
 * ID - The Quest ID + The Difficulty
 * Quest_ID - The ID of your quest
 * Difficulty - The Difficulty of your Event
@@ -110,11 +110,26 @@ Now you need to go int o Sugoroku_Maps and add a new line
 * Is_Cpu_Only - ?
 * Danger_Line_Hp - ?
 
-
-
-
-
-
+This is my example of an Sugoroku_Maps, I'll add in information on what you should changed
+* 199802060015 The Quest ID + The Difficulty
+* 19980206001 - The ID of your quest
+* 5
+* 33
+* 6
+* 8
+* 39
+* 0
+* 0
+* 0
+* 0
+* 0
+* 0
+* 22
+* 2
+* NULL
+* 1
+* 0
+* 40000
 
 ## **NEW EVENT + NEW QUESTS**
 In this section I will be showing you how to create a new Event with new Quests.
