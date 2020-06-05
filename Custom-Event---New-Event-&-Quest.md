@@ -138,3 +138,5 @@ To start, download a copy of the C++ File and get a copy of the latest Database
 ## **EXISTING EVENT + NEW QUEST**
 In this section I will be showing you how to create Quests in a existing event.
 To start, download a copy of the C++ File and get a copy of the latest Database
+
+## **CUSTOM FRIENDS**
