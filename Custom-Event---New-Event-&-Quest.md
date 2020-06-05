@@ -8,7 +8,7 @@ To create a new Event go into the Area section of the Database and create a new 
 * World_ID - ?
 * Name - Event Name
 * Prev_area_id: The previous area, only really used in Story
-* All_clear_bonus_stones - ?, only really used in Story
+* All_clear_bonus_stones - Some sort of bonus when you've cleared all the stages?
 * bgm_id - I assume for custom BGM, but everything is NULL
 * Area_Icon_id - ?
 * Width - The Width
@@ -56,6 +56,61 @@ This is my example of an event, I'll add in information on what you should chang
 * 1
 * NULL
 * NULL
+
+Here is where we will make the neq Quest which everyone will need to do, go to the quest 
+* Id - Quest ID, Normall just the EventID + 001, 002 ETC
+* Area_ID - The event id you want this quest to be in
+* Name - Name of the
+* Prev_Quest_Id - The previous quest, example if you finish Boss rush 1 it will unlock Boss rush 2 
+* Any_Clear_Bonus_Stones - I think 0 doesn't give a stone on clear and 1 gives a Stone
+* All_Clear_Bonus_Stones - Some sort of bonus when you've cleared all the stages?
+* Icon_X - ?
+* Icon_Y - ?
+* Visit_Count_Max - Limited Vists to the Event
+* Interval_Reset_Visited_Days - ?
+* Can_Ignore_Difficulty_Order - If you can do the harder difficulty without doing the ones before it
+* Limitation_Announcement_Master_Id - ?
+* Boostable - Can you boost?
+* Start_At - When does it start
+
+This is my example of an quest, I'll add in information on what you should changed
+* 19980206001 - Your ID + Which Stage, for now this is the first Stage so I added 01
+* 19980206 - Your Event ID
+* Custom Quest One - Your Name
+* NULL
+* NULL
+* NULL
+* 1
+* 1
+* NULL
+* NULL
+* 1
+* NULL
+* 0
+* 2015-10-30 00:00:00
+
+Now you need to go int o Sugoroku_Maps and add a new line
+* ID - The Quest ID + The Difficulty
+* Quest_ID - The ID of your quest
+* Difficulty - The Difficulty of your Event
+* Sugoroku_Bgm_ID - ?
+* Battle_Bgm_Id - ?
+* Boss_Bgm_Id - ?
+* Battle_Background_Id - ?
+* Act - The ACT Cost of the Event
+* Eventkagi_Num - ?
+* User_Exp - ?
+* Zeni - ?
+* Start_Script_Id - ?
+* Finish_Script_Id - ?
+* First_Focus_Step - ?
+* Dice_Id - ?
+* Clear_Count_Max - ?
+* Sugoroku_Map_Puzzle_Color_Id - 1
+* Is_Cpu_Only - ?
+* Danger_Line_Hp - ?
+
+
 
 
 
